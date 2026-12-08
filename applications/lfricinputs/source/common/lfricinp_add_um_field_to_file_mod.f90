@@ -249,8 +249,9 @@ if (lookup_int(lbvc) >= 126 .and. lookup_int(lbvc) <= 139 &
       ! Calculating the pseudo-level number for snow fields
       ! This number is [land tile number]*1000 + [snow layer]
       ! Number of snow layers is taken to be 3 - TODO unhardcode?
-      snow_level_number = ( (level_number + 2)/3 ) * 1000                    &
-                           + (level_number - ((level_number + 2)/3 - 1)*3)
+      snow_level_number = (level_number - ((level_number + 8)/9 - 1)*9) * 1000 &
+                           + ( (level_number + 8)/9 )
+
       lookup_int(lbuser5) = snow_level_number
       write(log_scratch_space, '(A,I0)')                                     &
         "Pseudo-level number set as  ", snow_level_number
