@@ -73,6 +73,385 @@
         "kgo_checks": "",
     }) %}
 
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062006" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062006"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062003-2024062006.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062009" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062009"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062006-2024062009.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062012" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062012"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062009-2024062012.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062015" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062015"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062012-2024062015.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062018" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062018"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062015-2024062018.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062021" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062021"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062018-2024062021.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062100" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062100"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062021-2024062100.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062103" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062103"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062100-2024062103.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062106" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062106"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062103-2024062106.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062109" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062109"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062106-2024062109.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062112" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062112"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062109-2024062112.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062115" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062115"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062112-2024062115.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062118" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062118"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062115-2024062118.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062121" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062121"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062118-2024062121.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062200" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062200"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062121-2024062200.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062203" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062203"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062200-2024062203.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_2024062206" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","2024062206"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_2024062203-2024062206.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+{% elif task_ns.conf_name == "lfric2um-r2o_lbc-C448L70_tm3" %}
+
+    {% do task_dict.update({
+        "opt_confs": ["r2o_lbc","tm3"],
+        "resolution": "C448",
+        "mesh_name": "dynamics",
+        "source_grid_res": "C448",
+        "source_grid_levs": "70",
+        "source_grid_type": "global",
+        "target_grid_res": "N640",
+        "target_grid_levs": "70",
+        "target_grid_type": "global",
+        "source_dump": "/data/users/elliott.warren/lfric2um/sample_data/o-aa947/C448/20240620T0600Z/lfric_lbc_tm3.nc",
+        "namelist_src": "um_grid.nml",
+        "memory_plot_ex": true,
+        "kgo_checks": "",
+        "xios_info_level": 1,
+        "xios_print_file": ".false.",
+        "log_level": "debug",
+    }) %}
+
+
 {% elif task_ns.conf_name == "lfric2um-umlam-C48L70_N512L70" %}
 
     {% do task_dict.update({

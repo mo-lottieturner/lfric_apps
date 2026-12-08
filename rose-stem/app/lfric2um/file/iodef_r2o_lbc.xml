@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<simulation>
+
+  <!-- In this version we have ONE context  -->
+
+  <context id = "gungho_atm">
+
+    <axis_definition>
+      <axis id="vert_axis_half_levels" name="half_levels"/>
+      <axis id="vert_axis_full_levels" name="full_levels"/>
+      <axis id="radiation_levels" name="radiation_levels"/>
+      <axis id="land_tiles" name="land_tiles" n_glo="9"/>
+      <axis id="surface_tiles" name="surface_tiles" n_glo="11"/>
+      <axis id="surface_tiles_zoom" axis_ref="surface_tiles" name="surface_tiles_land">
+        <zoom_axis begin="0" n="9"/>
+      </axis>
+      <axis id="snow_layers_and_tiles" name="snow_layers_and_tiles" n_glo="27"/>
+      <axis id="soil_levels" name="soil_levels" n_glo="4"/>
+      <axis id="plant_func_types" name="plant_func_types" n_glo="5"/>
+      <axis id="monthly_climatology" name="monthly_climatology" n_glo="12"/>
+      <axis id="sea_ice_categories" name="sea_ice_categories" n_glo="1"/>
+    </axis_definition>
+
+    <grid_definition>
+      <grid id="node_grid">
+        <domain domain_ref="node"/>
+        <axis axis_ref="vert_axis_full_levels"/>
+      </grid>
+      <grid id="half_level_face_grid">
+        <domain domain_ref="face"/>
+        <axis axis_ref="vert_axis_half_levels"/>
+      </grid>
+      <grid id="full_level_face_grid">
+        <domain domain_ref="face"/>
+        <axis axis_ref="vert_axis_full_levels"/>
+      </grid>
+      <grid id="half_level_edge_grid">
+        <domain domain_ref="edge"/>
+        <axis axis_ref="vert_axis_half_levels"/>
+      </grid>
+      <grid id="soil_levels_face_grid">
+        <domain domain_ref="face"/>
+        <axis axis_ref="soil_levels"/>
+      </grid>
+
+      <grid id="3D_monthly_grid">
+        <domain domain_ref="face"/>
+        <axis axis_ref="vert_axis_full_levels"/>
+        <axis axis_ref="monthly_climatology"/>
+      </grid>
+      <grid id="pft_monthly_grid">
+        <domain domain_ref="face"/>
+        <axis axis_ref="plant_func_types"/>
+        <axis axis_ref="monthly_climatology"/>
+      </grid>
+    </grid_definition>
+
+    <file_definition
+  type="one_file"
+  time_counter="none">
+
+      <!-- File definition for lfric checkpoint read -->
+      <file id="lfric_checkpoint_read" name="lfric_checkpoint_read" mode="read" output_freq="1ts" convention="UGRID" cyclic="true" enabled=".FALSE.">
+       <field_group id="lfric_checkpoint_read_field_group" >
+  <field id="read_u_in_w3" name="u_in_w3" long_name="eastward_wind_at_cell_centres" standard_name="eastward_wind" unit="m s-1" grid_ref="half_level_face_grid" operation="instant" />
+  <field id="read_v_in_w3" name="v_in_w3" long_name="northward_wind_at_cell_centres" standard_name="northward_wind" unit="m s-1" grid_ref="half_level_face_grid" operation="instant" />
+  <field id="read_w_in_wth" name="w_in_wth" long_name="upward_air_velocity_at_cell_interfaces" standard_name="upward_air_velocity" unit="m s-1" grid_ref="full_level_face_grid" operation="instant" />
+  <field id="read_theta" name="theta" long_name="air_potential_temperature" standard_name="air_potential_temperature" unit="K" grid_ref="full_level_face_grid" operation="instant" />
+  <field id="read_q" name="qv" long_name="specific_humidity" unit="kg kg-1" grid_ref="full_level_face_grid" operation="instant" />
+  <field id="read_qcf" name="qcf" long_name="specific_cloud_frozen_water" unit="kg kg-1" grid_ref="full_level_face_grid" operation="instant" />
+  <field id="read_qcl" name="qcl" long_name="specific_humidity" unit="kg kg-1" grid_ref="full_level_face_grid" operation="instant" />
+  <field id="read_rho_r2" name="r2rho" long_name="product_of_air_density_and_radius_squared" unit="kg m-1" grid_ref="half_level_face_grid" operation="instant" />
+  <field id="read_exner" name="exner" long_name="exner_pressure" unit="1" grid_ref="half_level_face_grid" operation="instant" />
+  <field id="read_exner_star" name="exner_star" long_name="surface_exner_pressure" unit="1" domain_ref="face" operation="instant" />
+  <field id="read_surface_altitude" name="orography" long_name="surface_altitude" unit="m" domain_ref="face" operation="instant" />
+  <field id="read_m_v" name="m_v" long_name="humidity_mixing_ratio"  unit="kg kg-1" grid_ref="full_level_face_grid" operation="instant" />
+  <field id="read_m_r" name="m_r" long_name="rain_mixing_ratio"  unit="kg kg-1" grid_ref="full_level_face_grid" operation="instant" />
+
+       </field_group>
+      </file>
+
+    </file_definition>
+  </context>
+
+  <context id = "xios">
+    <variable_definition>
+      <variable_group id = "buffer">
+        <variable id = "optimal_buffer_size" type = "string" >performance</variable>
+        <variable id = "buffer_size_factor" type = "double" >1.0</variable>
+      </variable_group>
+
+      <variable_group id = "parameters" >
+        <variable id = "using_server" type = "bool" >true</variable>
+        <variable id = "info_level" type = "int" >$XIOS_INFO_LEVEL</variable>
+        <variable id = "print_file" type="bool">$XIOS_PRINT_FILE</variable>
+      </variable_group>
+    </variable_definition>
+  </context>
+
+</simulation>
